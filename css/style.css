@@ -1,0 +1,36 @@
+body {
+  background: linear-gradient(180deg, #e6f3ff, #ffffff);
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #2b3a67;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #a9c9ff !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Card styling */
+.card {
+  border-radius: 18px;
+  border: none;
+}
+
+/* Custom Cloud Button */
+.btn-cloud {
+  background-color: #8fb9ff;
+  color: white;
+  border: none;
+}
+
+.btn-cloud:hover {
+  background-color: #6fa3ff;
+}
+
+/* Modal styling feel */
+.modal-content {
+  border-radius: 15px;
+}
